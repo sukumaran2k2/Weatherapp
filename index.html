@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather + Clothes Recommender</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1 style=""></h1>
+    <div class="app" id="app">
+      <header>
+        <div class="brand"><span class="dot"></span> Weather + Outfit</div>
+        <div class="search">
+          <input
+            id="cityInput"
+            type="text"
+            placeholder="Search city (e.g., Chennai)"
+          />
+          <button class="btn" id="searchBtn">Search</button>
+          <button class="btn" id="geoBtn">Use My Location</button>
+        </div>
+      </header>
+
+      <div class="error" id="errorBox">
+        Sorry, location not found or API error.
+      </div>
+
+      <div class="content">
+        <section class="card">
+          <div class="weather" id="weatherCard" style="visibility: hidden">
+            <div class="icon-wrap">
+              <img id="wIcon" src="" alt="icon" width="96" height="96" />
+            </div>
+            <div>
+              <h2 id="wTemp">--°C</h2>
+              <div class="muted" id="wDesc">—</div>
+              <div class="kv">
+                <div class="chip" id="wCity">City: —</div>
+                <div class="chip" id="wWind">Wind: —</div>
+                <div class="chip" id="wHumidity">Humidity: —</div>
+                <div class="chip" id="wFeels">Feels like: —</div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="card advice">
+          <div
+            class="badges"
+            id="adviceBadges"
+            style="display: none; margin-bottom: 8px"
+          ></div>
+          <h3>What to Wear</h3>
+          <ul id="adviceList">
+            <li>
+              Search a city or use your location to see outfit suggestions.
+            </li>
+          </ul>
+        </section>
+      </div>
+
+      <div class="footer" style="padding: 0 18px 16px 18px">
+        <div>
+         
+          
+        </div>
+        <div>Built with vanilla JS • Local only</div>
+      </div>
+    </div>
+
+    <div class="loader" id="loader"><div class="spinner"></div></div>
+
+    <script src="script.js" > </script>
+  </body>
+</html>
